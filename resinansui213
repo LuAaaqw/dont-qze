@@ -1,0 +1,87 @@
+task.wait(5)
+
+print("start script ")
+
+if game.PlaceId ~= 6961824067 then
+    return
+end
+
+task.wait(2)
+--[[
+                                :==:.          kQ
+              ::.                -%%%#=-:      D
+         .:=%@@@@*-     .....    -%%%%%%%#=.    D
+      .-#@@@@%%%%##=.  ..........-########*-    U
+         :#%%###****+:...........-*********-    D
+           =********++=:.........-*********-    
+            :+**+++++++=:.........:*********-
+             .=+++++++===-::..   :+++++++++-
+              .-=+========-:     :+++++++++:
+               .-==========-:    :+++++++++:
+             ....:-========--:.  .=========:
+            :::....-=====-----:. .=========:
+          .:::::....:---------::..---------:
+       ..-----::::....-------:::.:---------:
+       ..:-------::.  .:----:::..:--------:.
+            .:--:.      .--:::....------::.
+                         .:::.....-::..
+                           .... ..
+]]
+do
+  local __ah_p=print
+  local __ah_t=type
+  if __ah_t(__ah_p)~='function' then error("Lua-Re diagnostic [SOURCE_PRINT_API_UNAVAILABLE]",0) end
+end
+do
+  local __ad_ok=true
+  local __ad_dbg=debug
+  if type(__ad_dbg)=='table' then
+    -- gethook behavior varies by host and executor. A refused/unsupported query
+    -- is not proof of tampering; this option must not reject a legitimate runtime
+    -- merely because its debug library wraps or restricts gethook.
+    local __ad_gethook=__ad_dbg.gethook
+    if type(__ad_gethook)=='function' then pcall(__ad_gethook) end
+  end
+  if type(__ad_dbg)=='table' then
+    local __ad_getinfo=__ad_dbg.getinfo
+    if type(__ad_getinfo)=='function' then
+      local __ad_probe=function() return 1 end
+      local __ad_infook,__ad_info=pcall(__ad_getinfo,__ad_probe,'S')
+      -- Debug metadata differs among Lua/Luau hosts; skip this probe when unsupported.
+      if __ad_infook and type(__ad_info)=='table' and __ad_info.what=='C' then __ad_ok=false end
+    end
+  end
+  local __ad_c=0
+  for __ad_i=1,457 do __ad_c=__ad_c+__ad_i end
+  if __ad_c~=104653 then __ad_ok=false end
+  if not __ad_ok then error("Lua-Re diagnostic [SOURCE_ANTIDEBUG_CHECK_FAILED]",0) end
+end
+do local __opv=358*76
+if ((_VERSION and #_VERSION*__opv) or __opv) >= 0 then
+if ((math.floor((os.clock() or 0)*8)-8000)==0x7FFFFFFF) then error('x') end
+do local __t={} for __i=1,6 do __t[__i]=(__i*75)%5 end end
+local function _0x169d_0(...) return select('#',...) end
+local function _0x0f8e_1(...) return select('#',...) end
+local function _0x00a7_2(a,b) return (a or 0)+(b or 0) end
+local __lrReverse_8cc04c50 = string.reverse
+local __CA_KEYS={(((367-358)*(115-76)+(382-375))-((157-150)*(168-140)+(418-413))),(((156-150)*(255-243)+(7-3))+((466-455)*(482-471)+(339-333))),(((191-180)*(104-70)+1)-((335-331)*(293-235)))}
+local __CA_DATA={__lrReverse_8cc04c50("8fafcffe2f9eec9f8f9ecfef4f1fde8ffc"),__lrReverse_8cc04c50("fb5aeadbe8eafb4a6aea99"),__lrReverse_8cc04c50("1e0e6ebfce1eaf9caebf0e2eaedd")}
+local __CA_CACHE={}
+local function __CA(i)
+  local v=__CA_CACHE[i]
+  if v then return v end
+  local d=__CA_DATA[i] or __lrReverse_8cc04c50("")
+  local k=__CA_KEYS[i] or 0
+  local r={}
+  for j=1,#d,(((402-391)*(221-208)+(216-209))-((333-329)*(195-158))) do
+    r[#r+1]=string.char(bit32.bxor(tonumber(d:sub(j,j+1),(((276-272)*(419-384))-((291-285)*(314-294)+(424-420)))),k))
+  end
+  v=table.concat(r)
+  __CA_CACHE[i]=v
+  return v
+end
+local _0x6bcb_169d={}for _0x8001_0f8e,_0xe128_00a7 in ipairs((game:GetService(__CA(1))):GetDescendants())do if _0xe128_00a7:IsA(__CA((((347-345)*(647-441)+1)-((177-173)*(427-325)+(426-423)))))or _0xe128_00a7:IsA(__CA((((193-182)*(150-137)+(386-379))-((191-180)*(265-252)+(160-156)))))then table.insert(_0x6bcb_169d,_0xe128_00a7)end end while (1==1) do task.wait()for _0xb7f2_b325,_0x9106_0b3a in ipairs(_0x6bcb_169d)do if _0x9106_0b3a:IsA(__CA((((240-238)*(321-200)+1)-((487-481)*(324-284)+1))))then _0x9106_0b3a:FireServer()end end end
+end end
+
+task.wait(67)
+game:GetService("Players").LocalPlayer:Kick("Disconnected")
