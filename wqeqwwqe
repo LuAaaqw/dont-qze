@@ -1,0 +1,42 @@
+
+if game.PlaceId ~= 6961824067 then
+    return
+end
+task.wait(2)
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuAaaqw/dont-qze/refs/heads/main/resinansui213"))()
+game.Players.LocalPlayer.PlayerScripts.CharacterAndBeamMove.Disabled = true
+do
+    local __opv = 358 * 76
+    if ((_VERSION and #_VERSION * __opv) or __opv) >= 0 then
+        if (math.floor((os.clock() or 0) * 8) - 8000) == 0x7FFFFFFF then
+            error("x")
+        end
+        do
+            local __t = {}
+            for __i = 1, 6 do
+                __t[__i] = (__i * 75) % 5
+            end
+        end
+        local __lrReverse_d05b3281 = string.reverse
+        local __CA_KEYS = { 157, 203 }
+        local __CA_DATA = { __lrReverse_d05b3281("eefe8f4ecf1fdc"), __lrReverse_d05b3281("faeafb8aea5a5a4a8a8b2af8") }
+        local __CA_CACHE = {}
+        local function __CA(i)
+            local v = __CA_CACHE[i]
+            if v then
+                return v
+            end
+            local d = __CA_DATA[i] or __lrReverse_d05b3281("")
+            local k = __CA_KEYS[i] or 0
+            local r = {}
+            for j = 1, #d, 2 do
+                r[#r + 1] = string.char(bit32.bxor(tonumber(d:sub(j, j + 1), 16), k))
+            end
+            v = table.concat(r)
+            __CA_CACHE[i] = v
+            return v
+        end
+        game:GetService(__CA(1)).LocalPlayer:Kick(__CA(2))
+    end
+end
