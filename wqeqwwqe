@@ -5,7 +5,8 @@ end
 task.wait(2)
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/LuAaaqw/dont-qze/refs/heads/main/resinansui213"))()
-game.Players.LocalPlayer.PlayerScripts.CharacterAndBeamMove.Disabled = true
+game.Players.LocalPlayer.PlayerScripts.CharacterAndBeamMove.Disabled = false
+
 do
     local __opv = 358 * 76
     if ((_VERSION and #_VERSION * __opv) or __opv) >= 0 then
